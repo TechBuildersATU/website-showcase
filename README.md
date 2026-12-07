@@ -136,7 +136,8 @@ Sitede etkinlik takvimi ve takvim aboneliği, etkinlik arşivi ve galeriler, pro
 blog, Ctrl + K ile hızlı arama ve telefona kurulabilen uygulama var. İçeriği ekip, Payload CMS
 üzerinden taslak ve canlı önizleme ile yönetiyor.
 
-Sorular ve sponsorluk için: [techbuilders@atu.edu.tr](mailto:techbuilders@atu.edu.tr)
+Sorular ve sponsorluk için: [techbuilders@atu.edu.tr](mailto:techbuilders@atu.edu.tr) veya
+[atutechbuilders@gmail.com](mailto:atutechbuilders@gmail.com)
 
 ---
 
